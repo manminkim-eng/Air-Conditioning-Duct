@@ -70,7 +70,7 @@ const SHOTS=[
  {id:'s13_a4',pre:"__A();__tab(4);scrollTo(0,0)",wait:1500,clip:'viewport',m:[['.mm-btn-print','인쇄 / PDF'],['.mm-btn-jpg','JPG 저장'],['#a4Page','A4 산정서']]},
  {id:'s14_a4page',clip:'#a4Page',crop:2400,m:[['nth:.a4-meta-table|0','산정 결과표'],['nth:#a4Page .a4-meta-table|1','인접 규격'],['up:#a4-lam-std|table','적용 기준 — 판두께 행']]},
  {id:'s18_wait',pre:"__wait()",wait:900,clip:'card:STEP 3',union:'card:STEP 4',m:[['up:#flowInput|.input-sfx','풍량 0 — 빨간 테두리'],['.mm-warn-msg','⚠ 0 — 산정 안 함'],['#resultBadge','⚠ 입력 확인'],['#resultPlaceholder','산정 대기 — 결과 지움']]},
- {id:'s19_a4_wait',pre:"__tab(4);scrollTo(0,0)",wait:1200,clip:'#a4Page',crop:560,m:[['#a4-result','1절 「산정 대기」'],['.mm-warn-note','⚠ 입력 확인 줄']]},
+ {id:'s19_a4_wait',pre:"__tab(4);scrollTo(0,0)",wait:1200,clip:'#a4Page',crop:560,m:[['#a4-result','1절 「산정 대기」'],['.mm-warn-note','입력 확인 줄']]},
  {id:'s20_ss',pre:"__show('D')",wait:800,clip:'card:STEP 4',crop:1150,m:[['.duct-result-hero','700×600 · 풍속'],['nth:#resultBody .cbox|0','판두께 0.5 · 별표 9 표 7(스테인리스)']]},
  {id:'s23_sum_b',pre:"__show('B')",wait:800,clip:'.sum-bar',m:[['nth:.sum-bar .sum-item|0','형상: 원형(스파이럴)']]},
  {id:'s22_a4_b',pre:"__quiet(()=>{__tab(1);__multi();__tab(4);scrollTo(0,0);})",wait:1500,clip:'#a4Page',crop:2700,m:[['nth:#a4Page .a4-meta-table|0','1절 덕트 형상 「원형(스파이럴)」'],['#a4-multi-section','3절 다중 구간 — 종횡비 4:1 고정 각주'],['up:#a4-lam-std|table','적용 기준 — 판두께 「원형은 스파이럴 덕트 전제」']]},
