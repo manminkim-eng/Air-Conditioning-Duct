@@ -83,6 +83,7 @@ EXTRA_CSS = """<style>
   .pair{grid-template-columns:1fr 1fr}.tri{grid-template-columns:repeat(3,1fr)}
   .brk .tbl{break-inside:auto}.brk tr{break-inside:avoid}.brk thead{display:table-header-group}
 }
+@media print{#ch6 .tbl{break-inside:auto}#ch6 tr{break-inside:avoid}#ch6 thead{display:table-header-group}#fig-s03_step2 img{max-height:128mm}#ch3 .pair .tbl{break-inside:auto}#ch3 .pair tr{break-inside:avoid}} /* 한 쪽보다 긴 표 · 그림이 제목과 떨어져 빈 쪽이 생기는 것 방지 */
 </style>"""
 K = lambda t: '<div class="k1">' + t + '</div>'
 BR = lambda t: '<div class="brk">' + t + '</div>'
