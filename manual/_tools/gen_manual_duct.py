@@ -37,6 +37,7 @@ assert '법정 풍속 상한' not in EX['A_a4'] and EX['m375']['page'] <= EX['m3
 
 VER = 'Ver-6.1'
 REL = 'v6.1.6'
+TOOL = 'v6.1.14'   # 대상 프로그램 판(2026-12-14) — 위 값은 본문 · 변경 내역의 화면 대응 판
 DATE = '2026-11-24'
 PDF = '공조덕트_사용자매뉴얼_Ver-6.1.pdf'
 APP_URL = 'https://manminkim-eng.github.io/Air-Conditioning-Duct/'
@@ -100,7 +101,7 @@ S = []
 S.append(f"""{EXTRA_CSS}<section class="ch" id="ch0"><h2><span class="n">00</span>이 매뉴얼에 대하여</h2>
 <p class="lead">{APP}은 공조 · 환기 덕트의 풍량과 마찰손실 기준으로 <b>사각 · 원형(스파이럴) · 편평 덕트 규격</b>을 정하고 <b>풍속 · 판두께 · 장단비</b>를 확인한 뒤, 계통 정압(마찰 + 국부저항)과 A4 산정서까지 만듭니다. 근거는 {GOSI} <b>별표 9 덕트설비</b>이며, 별표 9에 수치가 없는 값(설계 권장 풍속 · λ 고정값 · 피팅 ζ · 보강 간격 등)은 <b>실무 참고값</b>으로 구분해 표시합니다.</p>
 {K(T([
- ['대상 프로그램', f'{APP} <b>MANMIN {VER}</b>({REL}) — 탭 막대 「📘 매뉴얼」 버튼으로 이 문서가 열립니다'],
+ ['대상 프로그램', f'{APP} <b>MANMIN {VER}</b>({TOOL}) — 탭 막대 「📘 매뉴얼」 버튼으로 이 문서가 열립니다'],
  ['접속 주소', f'<a href="{APP_URL}" target="_blank" rel="noopener">manminkim-eng.github.io/Air-Conditioning-Duct</a>'],
  ['매뉴얼 판', f'<b>{VER}</b> (화면 표기와 같은 판 번호 · {REL} 화면 기준) · {DATE} · 계산서(A4) 그림 2026-12-14 갱신(v6.1.13) · 작성 김만민 건축사(㈜대성건축사사무소)'],
  ['내려받기', f'<a href="{PDF}" download>PDF(A4)</a> · <a href="../index.html">{APP} 열기</a>'],
