@@ -37,7 +37,7 @@ assert '법정 풍속 상한' not in EX['A_a4'] and EX['m375']['page'] <= EX['m3
 
 VER = 'Ver-6.1'
 REL = 'v6.1.6'
-TOOL = 'v6.1.14'   # 대상 프로그램 판(2026-12-14) — 위 값은 본문 · 변경 내역의 화면 대응 판
+TOOL = 'v6.1.15'   # 대상 프로그램 판(2026-12-15) — 위 값은 본문 · 변경 내역의 화면 대응 판
 DATE = '2026-11-24'
 PDF = '공조덕트_사용자매뉴얼_Ver-6.1.pdf'
 APP_URL = 'https://manminkim-eng.github.io/Air-Conditioning-Duct/'
